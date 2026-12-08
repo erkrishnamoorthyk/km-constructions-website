@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="container-x grid gap-10 py-16 md:grid-cols-3">
         <div>
           <img src={logo} alt="KM Constructions & Designs logo" className="h-24 w-24 object-contain" />
-          <p className="mt-4 text-sm">A construction and architectural design company in Sivaganga, Tamil Nadu. {company.tagline}.</p>
+          <p className="mt-4 text-sm">Building contractors, residential &amp; commercial constructions, architectural design, and North Indian manpower supply serving Sivaganga (Sivagangai), Madurai &amp; Tamil Nadu. {company.tagline}.</p>
         </div>
         <nav aria-label="Footer navigation">
           <h2 className="font-display text-lg text-white">Quick Links</h2>

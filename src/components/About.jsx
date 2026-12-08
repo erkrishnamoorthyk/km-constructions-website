@@ -8,7 +8,7 @@ export default function About() {
           <h2 className="h2 mt-3">Building Excellence Through Innovation</h2>
           <div className="mt-4 h-1 w-16 bg-brand" />
           <p className="mt-6 text-lg leading-relaxed text-neutral-700">
-            KM Constructions &amp; Designs is a construction and architectural design company based in Sivaganga, Tamil Nadu. Led by qualified civil engineers, we combine design thinking with practical construction to take a project from vision to foundation.
+            KM Constructions &amp; Designs is a leading construction company and building contractor serving Sivaganga (Sivagangai), Madurai, and Tamil Nadu. Led by qualified civil engineers, we combine architectural design with practical building constructions and reliable North Indian skilled manpower supply to take every project from vision to foundation.
           </p>
           <p className="mt-4 leading-relaxed text-neutral-700">
             Our approach is summed up in our promise: <em>Precision in Planning. Perfection in Execution.</em> {company.statement}

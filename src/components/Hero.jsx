@@ -11,7 +11,7 @@ export default function Hero() {
             Building Your Vision.<br /><span className="text-brand">Creating Your Future.</span>
           </h1>
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-white/70">
-            From thoughtful planning to quality execution, KM Constructions &amp; Designs brings your building vision to life.
+            Trusted building contractors in Sivagangai (Sivaganga) &amp; Madurai — delivering residential &amp; commercial building constructions, architectural design, and North Indian skilled manpower supply.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <a href="#projects" className="btn-primary">Explore Our Projects</a>

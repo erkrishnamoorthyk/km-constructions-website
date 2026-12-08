@@ -9,10 +9,9 @@ export default function Projects() {
     <section id="projects" className="bg-white py-20">
       <div className="container-x">
         <p className="eyebrow">Portfolio</p>
-        <h2 className="h2 mt-3">Our Projects</h2>
+        <h2 className="h2 mt-3">Our Projects &amp; Sites</h2>
         <p className="mt-4 max-w-2xl text-neutral-600">
-          <span className="draft-tag">Sample entries</span>{' '}
-          Titles below are placeholders, not actual KM Constructions projects. Real photographs and details will replace them.
+          Ongoing, upcoming, and completed construction sites across Sivagangai &amp; surrounding areas.
         </p>
         <div className="mt-8 flex flex-wrap gap-2" role="group" aria-label="Filter projects">
           {projectFilters.map((f) => (
