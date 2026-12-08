@@ -48,16 +48,16 @@ export const services = [
 
 export const projects = [
   { id: 1, title: 'Mr. Ranjith Kumar – Karungapatti (Site 1)', category: 'Residential', status: 'Completed', image: '/projects/luxury-house.png', location: 'Karungapatti, Sivagangai' },
-  { id: 2, title: 'Mr. Krishnamoorthy Karmegam – Karungapatti (Site 1)', category: 'Residential', status: 'Ongoing', image: '/projects/architecture-hero.jpg', location: 'Karungapatti, Sivagangai' },
-  { id: 3, title: 'Mr. Munishwaran – Karungapatti (Site 2)', category: 'Residential', status: 'Ongoing', image: null, location: 'Karungapatti, Sivagangai' },
-  { id: 4, title: 'Mr. Sethumadhavan – Devakottai (Site 1)', category: 'Residential', status: 'Ongoing', image: '/projects/company-brochure.jpg', location: 'Devakottai, Sivagangai' },
-  { id: 5, title: 'Mr. Logesh – Okkur (Site 1)', category: 'Residential', status: 'Ongoing', image: null, location: 'Okkur, Sivagangai' },
-  { id: 6, title: 'Mr. Vasanthkumar – Karungapatti (Site 3)', category: 'Residential', status: 'Starting Soon', image: null, location: 'Karungapatti, Sivagangai' },
-  { id: 7, title: 'Mr. Sridhar – Devakottai (Site 2)', category: 'Residential', status: 'Starting Soon', image: null, location: 'Devakottai, Sivagangai' },
-  { id: 8, title: 'Mr. Alagarsamy – Okkur (Site 2)', category: 'Residential', status: 'Starting Soon', image: null, location: 'Okkur, Sivagangai' },
-  { id: 9, title: 'Mr. Santhosh – Melamangalam (Site 1)', category: 'Residential', status: 'Starting Soon', image: null, location: 'Melamangalam, Sivagangai' },
-  { id: 10, title: 'Mr. Deepak – Paganeri (Site 1)', category: 'Residential', status: 'Starting Soon', image: null, location: 'Paganeri, Sivagangai' },
-  { id: 11, title: 'Mr. Perumal – Piravalur (Site 1)', category: 'Residential', status: 'Starting Soon', image: null, location: 'Piravalur, Sivagangai' },
+  { id: 2, title: 'Mr. Krishnamoorthy Karmegam – Karungapatti (Site 1)', category: 'Residential', status: 'Ongoing', image: '/projects/ongoing-residence-1.jpg', location: 'Karungapatti, Sivagangai' },
+  { id: 3, title: 'Mr. Munishwaran – Karungapatti (Site 2)', category: 'Residential', status: 'Ongoing', image: '/projects/ongoing-residence-2.jpg', location: 'Karungapatti, Sivagangai' },
+  { id: 4, title: 'Mr. Sethumadhavan – Devakottai (Site 1)', category: 'Residential', status: 'Ongoing', image: '/projects/architecture-hero.jpg', location: 'Devakottai, Sivagangai' },
+  { id: 5, title: 'Mr. Logesh – Okkur (Site 1)', category: 'Residential', status: 'Ongoing', image: '/projects/company-brochure.jpg', location: 'Okkur, Sivagangai' },
+  { id: 6, title: 'Mr. Vasanthkumar – Karungapatti (Site 3)', category: 'Residential', status: 'Starting Soon', image: '/projects/elevation-modern-1.jpg', location: 'Karungapatti, Sivagangai' },
+  { id: 7, title: 'Mr. Sridhar – Devakottai (Site 2)', category: 'Residential', status: 'Starting Soon', image: '/projects/elevation-modern-2.jpg', location: 'Devakottai, Sivagangai' },
+  { id: 8, title: 'Mr. Alagarsamy – Okkur (Site 2)', category: 'Residential', status: 'Starting Soon', image: '/projects/elevation-modern-3.jpg', location: 'Okkur, Sivagangai' },
+  { id: 9, title: 'Mr. Santhosh – Melamangalam (Site 1)', category: 'Residential', status: 'Starting Soon', image: '/projects/architecture-hero.jpg', location: 'Melamangalam, Sivagangai' },
+  { id: 10, title: 'Mr. Deepak – Paganeri (Site 1)', category: 'Residential', status: 'Starting Soon', image: '/projects/elevation-modern-1.jpg', location: 'Paganeri, Sivagangai' },
+  { id: 11, title: 'Mr. Perumal – Piravalur (Site 1)', category: 'Residential', status: 'Starting Soon', image: '/projects/elevation-modern-2.jpg', location: 'Piravalur, Sivagangai' },
 ]
 export const projectFilters = ['All', 'Ongoing', 'Starting Soon', 'Completed']
 
