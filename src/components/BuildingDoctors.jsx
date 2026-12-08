@@ -7,9 +7,8 @@ export default function BuildingDoctors() {
           <p className="eyebrow">Building Doctor's</p>
           <h2 className="h2 mt-3">Your Building. Our Expertise.</h2>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/70">
-            Building Doctor's is our proposed building consultation offering – a way to talk through your building with our engineers and plan the right next step.
+            Building Doctor's is our dedicated building consultation service – talk through your project with our civil engineers and plan the right next step.
           </p>
-          <p className="mt-4"><span className="draft-tag">Draft – scope to be confirmed by client</span></p>
           <a href="#contact" className="btn-primary mt-8">Enquire Now</a>
         </div>
         <ul className="grid grid-cols-2 gap-px bg-white/10">

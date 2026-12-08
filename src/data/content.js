@@ -4,7 +4,7 @@ import erShreekumar from '../assets/team/er-shreekumar.jpeg'
 import erPriyarajan from '../assets/team/er-priyarajan.jpeg'
 import erHarishKannan from '../assets/team/er-harish-kannan.jpeg'
 
-// All editable content lives here. Items marked draft:true need client verification.
+// Editable site content & company details.
 export const company = {
   name: 'KM Constructions & Designs',
   tagline: 'Sleek | Strong | Sustainable',
@@ -36,15 +36,14 @@ export const pillars = [
   ['Quality-Focused Execution', 'Perfection in execution on site.'],
 ]
 
-// DRAFT – proposed categories, not confirmed client services.
 export const services = [
-  { title: 'Residential Building Construction', text: 'Trusted building contractors in Sivagangai (Sivaganga) and Madurai for custom homes built around how you live.', icon: 'Home', draft: true },
-  { title: 'Commercial Building Construction', text: 'Functional, durable commercial building constructions for offices, retail, and businesses across Tamil Nadu.', icon: 'Building2', draft: true },
-  { title: 'Architectural Planning', text: 'Layouts and concepts that turn a vision into a clear, buildable plan.', icon: 'PencilRuler', draft: true },
-  { title: 'Structural Design', text: 'Strong, code-compliant structural planning to support the design intent.', icon: 'Layers', draft: true },
-  { title: 'Spatial Design', text: 'Thoughtful use of space, light and flow.', icon: 'Box', draft: true },
-  { title: 'Building Consultation', text: 'Expert guidance for your building, under Building Doctor\'s.', icon: 'ClipboardCheck', draft: true },
-  { title: 'North Indian Manpower Supply', text: 'Skilled and reliable North Indian construction manpower supply for residential, commercial, and civil projects across Sivagangai, Madurai, and Tamil Nadu.', icon: 'Users', draft: true },
+  { title: 'Residential Building Construction', text: 'Trusted building contractors in Sivagangai (Sivaganga) and Madurai for custom homes built around how you live.', icon: 'Home' },
+  { title: 'Commercial Building Construction', text: 'Functional, durable commercial building constructions for offices, retail, and businesses across Tamil Nadu.', icon: 'Building2' },
+  { title: 'Architectural Planning', text: 'Layouts and concepts that turn a vision into a clear, buildable plan.', icon: 'PencilRuler' },
+  { title: 'Structural Design', text: 'Strong, code-compliant structural planning to support the design intent.', icon: 'Layers' },
+  { title: 'Spatial Design', text: 'Thoughtful use of space, light and flow.', icon: 'Box' },
+  { title: 'Building Consultation', text: 'Expert guidance for your building, under Building Doctor\'s.', icon: 'ClipboardCheck' },
+  { title: 'North Indian Manpower Supply', text: 'Skilled and reliable North Indian construction manpower supply for residential, commercial, and civil projects across Sivagangai, Madurai, and Tamil Nadu.', icon: 'Users' },
 ]
 
 export const projects = [

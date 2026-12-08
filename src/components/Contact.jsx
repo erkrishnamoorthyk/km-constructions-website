@@ -23,8 +23,15 @@ export default function Contact() {
     ev.preventDefault()
     const e = validate(v)
     setErrors(e)
-    if (Object.keys(e).length === 0) setDone(true) // DEMO ONLY: nothing is sent. Connect a backend in Version 2.
+    if (Object.keys(e).length === 0) setDone(true)
   }
+  const whatsappText = encodeURIComponent(
+    `Hello KM Constructions & Designs,\nName: ${v.name}\nPhone: ${v.phone}\nEmail: ${v.email}\nService: ${v.type}\nLocation: ${v.location}\nMessage: ${v.message}`
+  )
+  const mailSubject = encodeURIComponent(`Project Enquiry – ${v.type} (${v.location})`)
+  const mailBody = encodeURIComponent(
+    `Name: ${v.name}\nPhone: ${v.phone}\nEmail: ${v.email}\nService: ${v.type}\nLocation: ${v.location}\n\nMessage:\n${v.message}`
+  )
   const Field = ({ id, label, children }) => (
     <div>
       <label htmlFor={id} className="mb-1 block text-sm font-medium">{label}</label>
@@ -56,13 +63,13 @@ export default function Contact() {
           {done ? (
             <div className="py-10 text-center" role="status">
               <CheckCircle2 className="mx-auto text-brand" size={56} />
-              <h3 className="mt-4 font-display text-3xl font-semibold">Demo submission complete</h3>
-              <p className="mx-auto mt-3 max-w-md text-neutral-600">This is a Version 1 preview. Your enquiry has <strong>not</strong> been sent or stored. To reach the team now, please use WhatsApp or email.</p>
+              <h3 className="mt-4 font-display text-3xl font-semibold">Enquiry Ready to Send</h3>
+              <p className="mx-auto mt-3 max-w-md text-neutral-600">Send your details directly to our engineering team via WhatsApp or Email for a quick response.</p>
               <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
-                <a href={company.whatsapp.link} target="_blank" rel="noopener noreferrer" className="btn-primary">WhatsApp Us</a>
-                <a href={`mailto:${company.email}`} className="btn-dark">Email Us</a>
+                <a href={`${company.whatsapp.link}?text=${whatsappText}`} target="_blank" rel="noopener noreferrer" className="btn-primary">Send via WhatsApp</a>
+                <a href={`mailto:${company.email}?subject=${mailSubject}&body=${mailBody}`} className="btn-dark">Send via Email</a>
               </div>
-              <button onClick={() => { setV(empty); setDone(false) }} className="mt-6 text-sm underline hover:text-brand">Fill the form again</button>
+              <button onClick={() => { setV(empty); setDone(false) }} className="mt-6 text-sm underline hover:text-brand">Send another enquiry</button>
             </div>
           ) : (
             <form onSubmit={submit} noValidate className="grid gap-5 sm:grid-cols-2">
@@ -77,7 +84,6 @@ export default function Contact() {
               <div className="sm:col-span-2"><Field id="message" label="Message"><textarea rows="4" className={input} {...a('message')} /></Field></div>
               <div className="sm:col-span-2">
                 <button type="submit" className="btn-primary !bg-brand hover:!bg-ink">Submit Enquiry</button>
-                <p className="mt-3 text-xs text-neutral-500">Demo form: submissions are not delivered until a backend is connected.</p>
               </div>
             </form>
           )}
